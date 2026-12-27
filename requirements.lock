@@ -2,7 +2,7 @@ annotated-doc==0.0.5
 annotated-types==0.8.0
 anyio==4.15.1
 bacpypes3==0.0.110
-certifi==2026.7.22
+certifi==2026.11.20
 cffi==2.1.1
 click==8.5.0
 cmake==4.4.3
@@ -21,7 +21,7 @@ pydantic==2.13.5
 pydantic_core==2.46.5
 Pygments==2.21.0
 pymupdf==1.28.2
-pypdf==6.19.0
+pypdf==7.4.2
 pyserial==3.5
 pytest==9.1.1
 starlette==1.7.0
